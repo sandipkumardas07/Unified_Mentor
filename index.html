@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Teacher Booking Appointment</title>
+    <script src="das.js"></script>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .booking-form {
+            max-width: 400px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student-Teacher Booking Appointment</h1>
+    <div class="booking-form">
+        <form id="bookingForm">
+            <label for="teacher">Select Teacher:</label>
+            <select id="teacher" name="teacher">
+                <option value="teacher1">Teacher 1</option>
+                <option value="teacher2">Teacher 2</option>
+            </select>
+            <br><br>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date">
+            <br><br>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time">
+            <br><br>
+            <button type="submit">Book Appointment</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Appointment booked!');
+        });
+    </script>
+</body>
+</html>
